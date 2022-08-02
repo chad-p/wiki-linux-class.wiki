@@ -1,4 +1,4 @@
 Introduction to Programming
 
-# Interpreted vs. Complied
+# Interpreted vs. Compiled
 [[/resources/images/compiled_vs_interpreted.png]]
