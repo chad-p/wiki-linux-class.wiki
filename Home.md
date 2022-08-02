@@ -8,6 +8,7 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * Microsoft Learning Python - https://docs.microsoft.com/en-us/learn/paths/python-language/
 * Harvard's free Intro to Computer Science - https://cs50.harvard.edu/x/2022/
 * Quizlet Flashcards - https://quizlet.com/591555176/python-flash-cards/
+* Automate the Boring Stuff Book - https://automatetheboringstuff.com/
 
 # Sending Codes
 * https://www.online-python.com/online_python_compiler
@@ -24,6 +25,13 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 
 
 # Webcrates
+* [Lesson 01](https://webcrate.linuxinstructor.deta.app/crate/public/58ba25Tn4NPIpgGI)
+* [Lesson 02](https://webcrate.linuxinstructor.deta.app/crate/public/or1lOv6isVqTMfmP)
+* [Lesson 03](https://webcrate.linuxinstructor.deta.app/crate/public/axpluIF4zXxxuVbt)
+* [Lesson 04](https://webcrate.linuxinstructor.deta.app/crate/public/c7Ohq3Z6KdGAUg6Z)
+* [Lesson 05](https://webcrate.linuxinstructor.deta.app/crate/public/INhF3ezZabGAmNuw)
+* [Lesson 06](https://webcrate.linuxinstructor.deta.app/crate/public/drk44Fysc4NhRF3d)
+* [Lesson 07](https://webcrate.linuxinstructor.deta.app/crate/public/FuGY9QkJvUmuREBk)
 
 
 
