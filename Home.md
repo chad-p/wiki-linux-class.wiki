@@ -7,7 +7,7 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * Python Institute https://pythoninstitute.org/python-essentials-1   Actual course: https://edube.org/study/pe1
 * Microsoft Learning Python - https://docs.microsoft.com/en-us/learn/paths/python-language/
 * Harvard's free Intro to Computer Science - https://cs50.harvard.edu/x/2022/
-
+* Quizlet Flashcards - https://quizlet.com/591555176/python-flash-cards/
 
 # Sending Codes
 * https://www.online-python.com/online_python_compiler
@@ -23,9 +23,12 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * [Final Exam Review](https://kahoot.it/challenge/?quiz-id=965d1314-f019-4300-9553-7695c52ef571&single-player=true)
 
 
-# Lessons
-* [Lesson 01]
-* [Lesson 02]
+# Webcrates
+
+
+
+# Lesson Pages
+* [Lesson 01](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01)
 
 
 # Interesting Python Libraries
