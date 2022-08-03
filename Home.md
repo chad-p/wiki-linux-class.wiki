@@ -34,26 +34,8 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * [Lesson 07](https://webcrate.linuxinstructor.deta.app/crate/public/FuGY9QkJvUmuREBk)
 
 
-
 # Lesson Pages
 * [Lesson 01](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01)
-
-
-# Interesting Python Libraries
-* Netaddr - https://github.com/drkjam/netaddr
-* Netmiko - https://pypi.org/project/netmiko/
-* Paramiko - https://github.com/paramiko/paramiko
-* Scapy - https://github.com/secdev/scapy
-* Napalm - https://github.com/napalm-automation/napalm
-* Pyez - https://github.com/Juniper/py-junos-eznc
-* NX-API - https://developer.cisco.com/docs/nx-os/#!working-with-nx-api-cli
-* Nornir - https://github.com/nornir-automation/nornir
-* Configparser - https://github.com/python/cpython/blob/master/Lib/configparser.py
-* Pasdas - https://github.com/pandas-dev/pandas
-* boto3 (AWS) - https://github.com/boto/boto3
-* google-api-python-client - https://github.com/google/google-api-python-client
-* PyMYSQL - https://github.com/PyMySQL/PyMySQL
-* Psycopg - http://initd.org/psycopg/
 
 
 # Additional Learning Topics
@@ -61,3 +43,18 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
     * https://www.freecodecamp.org/news/the-essentials-of-git-explained-in-five-minutes-d554019eded9/
     * https://dangitgit.com/en
     * https://learngitbranching.js.org/
+* Interesting Python Libraries
+    * Netaddr - https://github.com/drkjam/netaddr
+    * Netmiko - https://pypi.org/project/netmiko/
+    * Paramiko - https://github.com/paramiko/paramiko
+    * Scapy - https://github.com/secdev/scapy
+    * Napalm - https://github.com/napalm-automation/napalm
+    * Pyez - https://github.com/Juniper/py-junos-eznc
+    * NX-API - https://developer.cisco.com/docs/nx-os#!working-with-nx-api-cli
+    * Nornir - https://github.com/nornir-automation/nornir
+    * Configparser - https://github.com/python/cpython/blob/master/Lib/configparser.py
+    * Pasdas - https://github.com/pandas-dev/pandas
+    * boto3 (AWS) - https://github.com/boto/boto3
+    * google-api-python-client - https://github.com/google/google-api-python-client
+    * PyMYSQL - https://github.com/PyMySQL/PyMySQL
+    * Psycopg - http://initd.org/psycopg/
