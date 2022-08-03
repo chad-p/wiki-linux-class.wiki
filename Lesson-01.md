@@ -21,8 +21,20 @@ Introduction to Programming
 * https://www.interviewbit.com/blog/difference-between-python-2-and-3/
 
 
+# Python Editors
+* [Visual Studio Code - Support many languages](https://code.visualstudio.com/)
+* [PyCharm - Specially designed for Python](https://www.jetbrains.com/pycharm/download)
+* [SPYDER - Data Science](https://www.spyder-ide.org/)
+* [Python Jupyter Notebooks - Data Science](https://jupyter.org/install)
+
+
+# High Level vs Low Level
+* [[/resources/images/high_level-low_level.png]]
+
+
 # Interpreted vs. Compiled
 * A compiler's job is to transfer source code to machine code.
+* A Interpreter's job is to interpret and covert code at runtime.
 * [[/resources/images/compiled_vs_interpreted.png]]
 * [CS50 Youtube on Compiled vs Interpreted](https://www.youtube.com/watch?v=SjKEV8sDIAA&t=3135s)
 
@@ -31,6 +43,6 @@ Introduction to Programming
 * Camel Case
     * myName
     * getFunction
-* Snake Case
+* Snake Case  <-- Python Preferred
     * my_name
     * get_function
