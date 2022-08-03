@@ -44,7 +44,7 @@ Introduction to Programming
 
 
 # Data Types
-[Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data Types.pdf)
+[Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data%20Types.pdf)
 
 # Syntax
 [Jupyter Notebook - 03-Syntax](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/03-Syntax.pdf)
