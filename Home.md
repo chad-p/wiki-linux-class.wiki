@@ -10,7 +10,7 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * Quizlet Flashcards - https://quizlet.com/591555176/python-flash-cards/
 * Automate the Boring Stuff Book - https://automatetheboringstuff.com/
 
-# Sending Codes
+# Sharing Code
 * https://www.online-python.com/online_python_compiler
 
 
@@ -56,3 +56,8 @@ Welcome to the python-notes wiki! This is a page that I use to remind myself wha
 * Psycopg - http://initd.org/psycopg/
 
 
+# Additional Learning Topics
+* Git
+    * https://www.freecodecamp.org/news/the-essentials-of-git-explained-in-five-minutes-d554019eded9/
+    * https://dangitgit.com/en
+    * https://learngitbranching.js.org/
