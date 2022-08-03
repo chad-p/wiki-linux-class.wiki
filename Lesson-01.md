@@ -22,13 +22,17 @@ Introduction to Programming
 
 
 # Python Editors
-* [Visual Studio Code - Support many languages](https://code.visualstudio.com/)
-* [PyCharm - Specially designed for Python](https://www.jetbrains.com/pycharm/download)
-* [SPYDER - Data Science](https://www.spyder-ide.org/)
-* [Python Jupyter Notebooks - Data Science](https://jupyter.org/install)
+* [Visual Studio Code](https://code.visualstudio.com/) - Support many languages
+* [PyCharm](https://www.jetbrains.com/pycharm/download)  - Specially designed for Python
+* [SPYDER](https://www.spyder-ide.org/) - Data Science
+* [Python Jupyter Notebooks](https://jupyter.org/install) - Data Science
 
 
 # High Level vs Low Level
+* Low
+    * Assembly language - https://assembly.happycodings.com/code13.html
+* High
+    * Java, C, Python, Ruby
 * [[/resources/images/high_level-low_level.png]]
 
 
@@ -39,7 +43,9 @@ Introduction to Programming
 * [CS50 Youtube on Compiled vs Interpreted](https://www.youtube.com/watch?v=SjKEV8sDIAA&t=3135s)
 
 
-# Camels vs Snakes
+# Syntax
+
+### Camels vs Snakes
 * Camel Case
     * myName
     * getFunction
