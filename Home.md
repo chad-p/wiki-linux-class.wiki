@@ -1,4 +1,5 @@
-Welcome to the python-notes wiki! This is a page that I use to remind myself what to cover for a good review of some of the basic Python concepts to students! 
+Welcome to the Python Class Wiki! This is a page that I use to share additional content and links with students.
+
 # About Chad
 * https://www.linkedin.com/in/chadcloudguy/
 
