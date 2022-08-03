@@ -10,6 +10,7 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 * Harvard's free Intro to Computer Science - https://cs50.harvard.edu/x/2022/
 * Quizlet Flashcards - https://quizlet.com/591555176/python-flash-cards/
 * Automate the Boring Stuff Book - https://automatetheboringstuff.com/
+* Python Terms - https://www.pythonforbeginners.com/python-glossary
 
 # Sharing Code
 * https://www.online-python.com/online_python_compiler
@@ -37,6 +38,7 @@ Welcome to the Python Class Wiki! This is a page that I use to share additional 
 
 # Lesson Pages
 * [Lesson 01](https://github.com/chad-p/wiki-python-class/wiki/Lesson-01)
+* [Lesson 02](https://github.com/chad-p/wiki-python-class/wiki/Lesson-02)
 
 
 # Additional Learning Topics
