@@ -47,7 +47,7 @@ Introduction to Programming
 
 
 # Syntax
-[[/resources/pdfs/lesson-01/03-Syntax.pdf]]
+[Jupyter Notebook - 03-Syntax](/resources/pdfs/lesson-01/03-Syntax.pdf)
 
 ### Camels vs Snakes
 * Camel Case
