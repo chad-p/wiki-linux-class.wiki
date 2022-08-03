@@ -8,14 +8,14 @@ Introduction to Programming
     * https://pauljerimy.com/security-certification-roadmap/
 
 
-# What is Python
+### What is Python
 * High Level
 * Interpreted
 * Dynamically Typed
 * Focus on readability
 
 
-# Versions
+### Versions
 * Python 2 - End of Life (EOL)
 * Python 3 - Current
 * https://www.interviewbit.com/blog/difference-between-python-2-and-3/
