@@ -69,7 +69,7 @@ Data Types and Conditions
 
 
 ### Set
-
+* https://www.edureka.co/blog/data-structures-in-python/#set
 
 
 
