@@ -45,17 +45,12 @@ Introduction to Programming
 
 # Data Types
 [Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data%20Types.pdf)
+[Jupyter Notebook - 10-Booleans](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-02/10-bool.pdf)
+
 
 # Syntax
 [Jupyter Notebook - 03-Syntax](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/03-Syntax.pdf)
 
-### Camels vs Snakes
-* Camel Case
-    * myName
-    * getFunction
-* Snake Case  <-- Python Preferred
-    * my_name
-    * get_function
 
 ### Zen of Python
 ```
