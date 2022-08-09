@@ -45,6 +45,7 @@
 
 ### Data Types
 [Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data%20Types.pdf) 
+
 [Jupyter Notebook - 10-Booleans](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-02/10-bool.pdf)
 
 
