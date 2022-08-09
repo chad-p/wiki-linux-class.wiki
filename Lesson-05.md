@@ -1,26 +1,26 @@
 # Functions
 
-### Functions
+## Functions
 [Jupyter Notebook - 00-Functions](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/00-functions.pdf)
 * https://realpython.com/python-kwargs-and-args/
 * https://www.youtube.com/watch?v=sugvnHA7ElY&t=187s 
 * https://www.tutorialspoint.com/name-a-special-variable-in-python
 * https://www.freecodecamp.org/news/functions-in-python-a-beginners-guide/ 
 
-#### Scope
+### Scope
 * https://www.geeksforgeeks.org/global-local-variables-python/ 
 
 
 
-### Code Handling
+## Code Handling
 [Jupyter Notebook - 01-Code Handling](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/01-code_handling.pdf)
 
 
-### Recursion
+## Recursion
 [Jupyter Notebook - 02-Recursion](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/02-recursion.html)
 * https://www.geeksforgeeks.org/recursion-in-python/ 
 
-### Classes
+## Classes
 [Jupyter Notebook - 03-Classes](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/03-classes.pdf)
 * https://docs.python.org/3/reference/datamodel.html#special-method-names 
 * https://realpython.com/python3-object-oriented-programming/ 
