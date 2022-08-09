@@ -1,10 +1,10 @@
-File System & Error Handling
+# File System & Error Handling
 
-# Try & Except
+### Try & Except
 [Jupyter Notebook - 00-Try & Except](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/00-try_and_except.pdf)
 * https://pythonbasics.org/try-except/
 
-# Working with Files
+### Working with Files
 [Jupyter Notebook - 01-Working with Files](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/01-files.pdf) 
 
 [Jupyter Notebook - 02-With Open](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/02-with_open.pdf)
@@ -14,7 +14,7 @@ File System & Error Handling
 * https://realpython.com/working-with-files-in-python/ 
 
 
-# Modules
+### Modules
 [Jupyter Notebook - 03-Modules](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/04-modules.pdf)
 * https://pypi.org/ 
 * https://www.pythonforbeginners.com/basics/how-to-use-the-platform-module-in-python
@@ -24,7 +24,7 @@ File System & Error Handling
 * https://www.hackingloops.com/python-libraries-for-cybersecurity-development/ 
 
 
-# Logs
+### Logs
 [Jupyter Notebook - 04-Logs](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/05-logs.pdf)
 * https://www.delftstack.com/howto/python/python-log-parser/ 
 
