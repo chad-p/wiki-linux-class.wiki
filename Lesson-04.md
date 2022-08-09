@@ -5,7 +5,8 @@ File System & Error Handling
 * https://pythonbasics.org/try-except/
 
 # Working with Files
-[Jupyter Notebook - 01-Working with Files](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/01-files.pdf)
+[Jupyter Notebook - 01-Working with Files](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/01-files.pdf) 
+
 [Jupyter Notebook - 02-With Open](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-04/02-with_open.pdf)
 * https://tutorial.eyehunts.com/python/python-file-modes-open-write-append-r-r-w-w-x-etc/
 * https://www.tutorialspoint.com/python/file_seek.htm

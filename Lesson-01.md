@@ -1,6 +1,6 @@
-Introduction to Programming
+# Introduction to Programming
 
-# Why Python
+### Why Python
 * Top coding languages to learn
     * [LinkedIn Top 10](https://www.linkedin.com/pulse/top-10-programming-languages-learn-2022-daniel-abbott/)
     * [Top Language Chart by Github](https://madnight.github.io/githut/#/pull_requests/2021/4)
@@ -8,27 +8,27 @@ Introduction to Programming
     * https://pauljerimy.com/security-certification-roadmap/
 
 
-### What is Python
+#### What is Python
 * High Level
 * Interpreted
 * Dynamically Typed
 * Focus on readability
 
 
-### Versions
+#### Versions
 * Python 2 - End of Life (EOL)
 * Python 3 - Current
 * https://www.interviewbit.com/blog/difference-between-python-2-and-3/
 
 
-# Python Editors
+### Python Editors
 * [Visual Studio Code](https://code.visualstudio.com/) - Support many languages
 * [PyCharm](https://www.jetbrains.com/pycharm/download)  - Specially designed for Python
 * [SPYDER](https://www.spyder-ide.org/) - Data Science
 * [Python Jupyter Notebooks](https://jupyter.org/install) - Data Science
 
 
-# High Level vs Low Level
+### High Level vs Low Level
 * Low
     * Assembly language - https://assembly.happycodings.com/code13.html
 * High
@@ -36,23 +36,23 @@ Introduction to Programming
 * [[/resources/images/high_level-low_level.png]]
 
 
-# Interpreted vs. Compiled
+### Interpreted vs. Compiled
 * A compiler's job is to transfer source code to machine code.
 * A Interpreter's job is to interpret and covert code at runtime.
 * [[/resources/images/compiled_vs_interpreted.png]]
 * [CS50 Youtube on Compiled vs Interpreted](https://www.youtube.com/watch?v=SjKEV8sDIAA&t=3135s)
 
 
-# Data Types
-[Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data%20Types.pdf)
+### Data Types
+[Jupyter Notebook - 02-Data Types](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/02-Data%20Types.pdf) 
 [Jupyter Notebook - 10-Booleans](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-02/10-bool.pdf)
 
 
-# Syntax
+## Syntax
 [Jupyter Notebook - 03-Syntax](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-01/03-Syntax.pdf)
 
 
-### Zen of Python
+#### Zen of Python
 ```
 The Zen of Python, by Tim Peters
 
