@@ -11,13 +11,16 @@
 * https://www.geeksforgeeks.org/global-local-variables-python/ 
 
 
-
 ## Code Handling
 [Jupyter Notebook - 01-Code Handling](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/01-code_handling.pdf)
 
 
 ## Recursion
-[Jupyter Notebook - 02-Recursion](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/02-recursion.html)
+[Jupyter Notebook - 02-Recursion](/chad-p/wiki-python-class/wiki/resources/pdfs/lesson-05/02-recursion.pdf)
+![recursion](https://cdn.programiz.com/cdn/farfuture/6i17bRQT6hWIqw9JE5rMMyW527g7It_68T7kSzpIplo/mtime:1591262415/sites/tutorial2program/files/python-recursion-function.png)
+![recursion2](https://cdn.programiz.com/sites/tutorial2program/files/python-factorial-function.png)
+
+
 * https://www.geeksforgeeks.org/recursion-in-python/ 
 
 ## Classes
