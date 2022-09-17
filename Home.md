@@ -5,10 +5,10 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 
 
 # Recommended resources
-    * [LPI Essentials official Training](https://learning.lpi.org/en/learning-materials/010-160/1/)
-    * [Great IBM Training (free)](https://developer.ibm.com/tutorials/l-lpic1-map/)
-    * [Rishab Linux Essentials Training](https://notes.rishab.cloud/linux-essentials)
-    * [Redhat Interactive Lessons](https://developers.redhat.com/learn/lessons/linux-commands)
+    * LPI Essentials official Training - https://learning.lpi.org/en/learning-materials/010-160/1/
+    * Great IBM Training - https://developer.ibm.com/tutorials/l-lpic1-map/
+    * Rishab Linux Essentials Training - https://notes.rishab.cloud/linux-essentials
+    * Redhat Interactive Lessons - https://developers.redhat.com/learn/lessons/linux-commands
 
 
 # Kahoots
