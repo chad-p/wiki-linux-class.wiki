@@ -12,14 +12,14 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 
 
 # Kahoots
-* [Lesson 01](https://play.kahoot.it/v2/?quizId=b9b609a2-18f0-483d-a0c1-85d362c50444)
-* [Lesson 02](https://play.kahoot.it/v2/?quizId=2d6bd2f9-a8e8-4ca1-969b-67224bd8242a)
-* [Lesson 03](https://play.kahoot.it/v2/?quizId=221696cf-e8ee-4ca1-a9de-f0d1829d783a)
-* [Lesson 04](https://play.kahoot.it/v2/?quizId=d0002e52-aaf0-44a8-933f-1de5b355a8c6)
-* [Lesson 05](https://play.kahoot.it/v2/?quizId=102a351c-71eb-42f9-9ed8-0a24f4fec29e)
-* [Lesson 06]()
-* [Lesson 07]()
-* [Lesson 08]()
+* [Lesson 01](https://kahoot.it/challenge/?quiz-id=b9b609a2-18f0-483d-a0c1-85d362c50444&single-player=true)
+* [Lesson 02](https://kahoot.it/challenge/?quiz-id=2d6bd2f9-a8e8-4ca1-969b-67224bd8242a&single-player=true)
+* [Lesson 03](https://kahoot.it/challenge/?quiz-id=221696cf-e8ee-4ca1-a9de-f0d1829d783a&single-player=true)
+* [Lesson 04](https://kahoot.it/challenge/?quiz-id=d0002e52-aaf0-44a8-933f-1de5b355a8c6&single-player=true)
+* [Lesson 05](https://kahoot.it/challenge/?quiz-id=102a351c-71eb-42f9-9ed8-0a24f4fec29e&single-player=true)
+* [Lesson 06 - Not ready]()
+* [Lesson 07 - Not Ready]()
+* [Lesson 08 - Not Ready]()
 * [Final Exam Review](https://play.kahoot.it/v2/?quizId=cfc8aa8e-d2e2-42c6-93de-52a73df3d6b7)
 
 
