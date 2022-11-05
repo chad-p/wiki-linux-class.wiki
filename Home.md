@@ -20,7 +20,7 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * [Lesson 06 - Not ready]()
 * [Lesson 07 - Not Ready]()
 * [Lesson 08 - Not Ready]()
-* [Final Exam Review](https://play.kahoot.it/v2/?quizId=cfc8aa8e-d2e2-42c6-93de-52a73df3d6b7)
+* [Final Exam Review](https://kahoot.it/challenge/?quiz-id=cfc8aa8e-d2e2-42c6-93de-52a73df3d6b7&single-player=true)
 
 
 # Webcrates
