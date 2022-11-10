@@ -21,6 +21,7 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * [Lesson 07 - Not Ready]()
 * [Lesson 08 - Not Ready]()
 * [Final Exam Review](https://kahoot.it/challenge/?quiz-id=cfc8aa8e-d2e2-42c6-93de-52a73df3d6b7&single-player=true)
+* [Final Exam Review - Lesson 7](https://kahoot.it/challenge/?quiz-id=7f7088aa-a12b-43f1-94e5-fee98dc8a764&single-player=true)
 * [LPI Essentials Review](https://kahoot.it/challenge/?quiz-id=910248ed-0b5c-4f4f-a0ee-fa5ac5f91e71&single-player=true)
 
 
