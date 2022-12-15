@@ -66,8 +66,3 @@ Misc
 
 ### Troubleshooting
 * If slow (turtle icon) try turning off [windows core isolation setting](https://www.pcworld.com/article/1069899/windows-11s-performance-stealing-security-feature-is-now-on-by-default.html). 
-
-# System Libraries
-# Users
-# CLI Interface
-# Terminal Emulator
