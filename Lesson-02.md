@@ -70,6 +70,7 @@ rm -v !("file_to_keep")
 
 # Using Find
 - https://www.tecmint.com/35-practical-examples-of-linux-find-command/
+- https://linuxconfig.org/locate-vs-find-what-is-the-difference
 ```sh
 find . -name myfile.txt
 ```
