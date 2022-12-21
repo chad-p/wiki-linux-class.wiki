@@ -1,7 +1,10 @@
 # Networking and System Management
 
-# Ping
-```sh
+- [Check out explainshell.com - trust me.](https://explainshell.com/explain?cmd=apt-get+update+%26%26+apt-get+upgrade)
+- [Bash hotkeys - yes, please!](https://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
+
+# Ping and Jobs
+- https://www.redhat.com/sysadmin/jobs-bg-fg
 ```sh
 ping 8.8.8.8
 # ctrl z (send process to background)
@@ -85,6 +88,7 @@ cat /etc/hosts
 ```
 
 # Netstat and SS
+- https://computingforgeeks.com/netstat-vs-ss-usage-guide-linux/
 ```sh
 # see established connections on specified port
 ss -n -o state established '( dport = :21 or sport = :21 )'
@@ -101,6 +105,7 @@ netstat -tulpn | grep 80
 ```
 
 # lsof
+- https://www.geeksforgeeks.org/lsof-command-in-linux-with-examples/
 ```sh
 lsof -u <user>
 lsof -i # all network connections
@@ -108,6 +113,7 @@ lsof -i :80
 ```
 
 # apt and dpkg
+- https://www.tecmint.com/linux-package-managers/
 ```sh
 apt update
 apt upgrade
@@ -163,6 +169,7 @@ rpm -qi cowsay  # Package summary
 ```
 
 # Services | Daemons
+- https://web.yueh.dev/learning/init-vs-systemd-what-is-an-init-daemon
 ```sh
 # Service is SysV
 server --status-all
