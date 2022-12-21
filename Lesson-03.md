@@ -84,7 +84,7 @@ sudo groupmems -lg sudo
 - https://www.computerhope.com/unix/visudo.htm
 
 - `visudo`
-- `sudo -l`  # Get info about my access
+- `sudo -l`  Get info about my access
 - `sudo -i`  same as `sudo  su -`  Logs into root
 
 
