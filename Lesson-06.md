@@ -1,10 +1,18 @@
 # Bash Scripting
 
+- [Site to check shell scripts](https://www.shellcheck.net/)
+
 # Alias
 - https://linuxize.com/post/how-to-create-bash-aliases/
 
 
 # Bash Scripting
+- https://www.gnu.org/software/bash/manual/html_node/Bash-Conditional-Expressions.html
+- https://www.redhat.com/sysadmin/formatting-date-command
+- https://www.networkworld.com/article/2694433/unix-good-coding-practices-for-bash.html
+- https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html
+- https://tldp.org/LDP/abs/html/options.html
+
 ```bash
 echo “What is your favorite dish?”  
 read dish
@@ -90,6 +98,9 @@ done
 ```
 
 # Arithmetic
+- https://phoenixnap.com/kb/bash-math#ftoc-heading-16
+- https://askubuntu.com/questions/939294/difference-between-let-expr-and
+
 ```sh
 #!/bin/bash
 y=5 
@@ -121,8 +132,9 @@ echo "scale=2; 11 / 5" | bc  # bc stands for basic calculator
 ```
 
 # Tar
-https://imgs.xkcd.com/comics/tar.png
-https://catchchallenger.herman-brule.com/wiki/Quick_Benchmark:_Gzip_vs_Bzip2_vs_LZMA_vs_XZ_vs_LZ4_vs_LZO
+![](https://imgs.xkcd.com/comics/tar.png)
+- https://www.interserver.net/tips/kb/use-tar-command-linux-examples/
+- https://catchchallenger.herman-brule.com/wiki/Quick_Benchmark:_Gzip_vs_Bzip2_vs_LZMA_vs_XZ_vs_LZ4_vs_LZO
 
   - [c]reate an archive and write it to a [f]ile:
     `tar cf target.tar file1 file2 file3`
@@ -233,7 +245,8 @@ https://catchchallenger.herman-brule.com/wiki/Quick_Benchmark:_Gzip_vs_Bzip2_vs_
 
 
 # Hasing
-https://codesigningstore.com/hash-algorithm-comparison
+- https://codesigningstore.com/hash-algorithm-comparison
+- https://www.redhat.com/sysadmin/hashing-checksums
 
 
 # Cron
