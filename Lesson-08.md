@@ -74,6 +74,30 @@ Fuzzing to find files directories hidden but accessible.  Can use tools such as 
 # SSH Banner
 Hide your wives, hide your kids, hide your ssh banners they're hacking everyone up in here.
 
-# Curl and Wget
+# Wget
 - `wget https://raw.githubusercontent.com/nmap/nmap/master/scripts/http-enum.nse`
-- 
+
+# Curl
+Book - https://ec.haxx.se/  
+![Julia Evans Curl Zine](https://jvns.ca/images/curl.jpeg)
+
+## Get Headers
+`curl -Is`
+
+## Ignore Cert
+`curl -k`
+
+## Follow redirects
+` curl -L `
+
+## Spoof Host Header
+```bash
+curl --verbose --header 'Host: example.com'  192.168.1.10
+```
+
+## Download a file
+```bash
+curl -o nifi-1.9.2.zip http://ftp.wayne.edu/apache/nifi/1.9.2/nifi-1.9.2-source-release.zip
+```
+
+
