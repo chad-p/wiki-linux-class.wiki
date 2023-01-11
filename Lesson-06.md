@@ -12,6 +12,7 @@
 - https://www.networkworld.com/article/2694433/unix-good-coding-practices-for-bash.html
 - https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html
 - https://tldp.org/LDP/abs/html/options.html
+- https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html#Conditional-Constructs
 
 ```bash
 echo “What is your favorite dish?”  
@@ -43,6 +44,7 @@ fi
 ```
 
 ```sh
+#!/bin/bash  
 for i in {1..255};
 do
     echo "i var is: $i"
@@ -90,6 +92,7 @@ fi
 ```
 
 ```sh
+#!/bin/bash  
 for i in {1..255};
 do
     let sum=$i*$i
@@ -102,7 +105,6 @@ done
 - https://askubuntu.com/questions/939294/difference-between-let-expr-and
 
 ```sh
-#!/bin/bash
 y=5 
 x=10
 
