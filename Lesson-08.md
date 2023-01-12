@@ -41,7 +41,7 @@ Neg:
 - https://sleeplessbeastie.eu/2018/09/10/how-to-make-iptables-configuration-persistent/  
 
 On reboot these changes will not be persistent
-Easyist way is to download and run `iptables-persistent`
+Easiest way is to download and run `iptables-persistent`
 
 
 # firewalld
