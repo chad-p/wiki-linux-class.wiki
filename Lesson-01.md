@@ -20,7 +20,7 @@
 # Distributions
 * [Wiki Distro Timeline](https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg)
 * [Distribution Comparison](https://linuxhint.com/linux_distribution_comparison/)
-![](resources/images/many_distrosjpg)
+![](resources/images/many_distros.jpg)
 
 ## Desktop Environments
 * [Top Desktop Environments](https://www.linuxandubuntu.com/home/desktop-environments-for-linux)

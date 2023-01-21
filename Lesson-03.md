@@ -53,6 +53,7 @@ ip -c a | grep inet | grep brd | cut -d " " -f 6 | cut -d "/" -f 1
 
 # Users
 - https://linuxhandbook.com/useradd-vs-adduser/
+![](resources/images/adduser_or_useradd.png)
 
 # Groups
 ```sh
