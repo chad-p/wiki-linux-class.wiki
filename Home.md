@@ -9,6 +9,7 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * Great IBM Training - https://developer.ibm.com/tutorials/l-lpic1-map/
 * Rishab Linux Essentials Training - https://notes.rishab.cloud/linux-essentials
 * Redhat Interactive Lessons - https://developers.redhat.com/learn/lessons/linux-commands
+* Over The Wire - https://overthewire.org/wargames/bandit/
 * Mind Map of Linux Commands - https://xmind.app/m/WwtB/
 
 
