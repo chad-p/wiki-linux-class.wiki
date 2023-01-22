@@ -58,3 +58,4 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
     * https://www.ocf.berkeley.edu/~ckuehl/tmux/
 * VIM
     * https://www.vimworkshop.com
+    * https://quickref.me/vim
