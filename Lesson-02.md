@@ -9,8 +9,12 @@
 
 # Cheatsheet
 - https://cheatography.com/davechild/cheat-sheets/linux-command-line/
+- [Crazy Big Linux Mindmap Command Cheatsheet](resources/pdfs/linux_mindmap_command_cheatsheet.pdf)
 
 # Gathering System Information
+`ls -lah`
+![](resources/images/ls_command.jpg)
+
 ```bash
 # What user is running
 whoami
@@ -89,6 +93,9 @@ ls zepplin 2>/dev/null
 
 tr a-z A-Z < filename.txt
 ```
+
+# Vim
+![](resources/images/chatgpt-exit-vim.png)
 
 # Globbing
 - https://linuxhint.com/bash_globbing_tutorial/

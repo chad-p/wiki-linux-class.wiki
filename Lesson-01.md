@@ -11,6 +11,8 @@
 * [27 Facts about linux](https://www.omgubuntu.co.uk/2018/08/interesting-facts-about-linux)
 * [GNU](https://www.gnu.org/)
 
+![](resources/images/use_linux.jpg)
+
 ## Kernel
 * [Linux Kernel](https://kernel.org/)
 * [Tutorials Point - Linux OS](https://www.tutorialspoint.com/operating_system/os_linux.htm)
