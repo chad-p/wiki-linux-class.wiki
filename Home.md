@@ -27,17 +27,6 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * [LPI Essentials Review](https://kahoot.it/challenge/?quiz-id=910248ed-0b5c-4f4f-a0ee-fa5ac5f91e71&single-player=true)
 
 
-# Webcrates
-* [Lesson 01](https://webcrate.linuxinstructor.deta.app/crate/public/dJd842MBtmE9q2Sm)
-* [Lesson 02](https://webcrate.linuxinstructor.deta.app/crate/public/eHHr9umZSBRaVBy0)
-* [Lesson 03](https://webcrate.linuxinstructor.deta.app/crate/public/KrBbvSfF0vkqFJfJ)
-* [Lesson 04](https://webcrate.linuxinstructor.deta.app/crate/public/eOiX955pCtX7FupF)
-* [Lesson 05](https://webcrate.linuxinstructor.deta.app/crate/public/YvCWa66ZAKtz6E0i)
-* [Lesson 06](https://webcrate.linuxinstructor.deta.app/crate/public/YPNdSBl9oSM7QlOT)
-* [Lesson 07](https://webcrate.linuxinstructor.deta.app/crate/public/zOwNZT66zxCgIG4o)
-* [Lesson 08](https://webcrate.linuxinstructor.deta.app/crate/public/QxhTIeuZZ22BzId4)
-
-
 # Lesson Pages
 * [Lesson 01](https://github.com/chad-p/wiki-linux-class/wiki/Lesson-01)
 * [Lesson 02](https://github.com/chad-p/wiki-linux-class/wiki/Lesson-02)
